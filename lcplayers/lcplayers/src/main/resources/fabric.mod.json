@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lcplayers",
+  "version": "1.0.0",
+  "name": "LC Fake Player",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.lcplayers.FakePlayers"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.17.0", "fabric-api": "*", "java": ">=21" }
+}
